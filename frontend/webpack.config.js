@@ -24,8 +24,6 @@ module.exports = {
   },
   mode: 'development',
 };
-
-
 module.exports = {
   entry: './src/index.jsx', // or your main TS file
   output: {
